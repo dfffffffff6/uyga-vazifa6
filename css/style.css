@@ -1,0 +1,437 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.header {
+    background-image:url(../img/759ae193a7ea30f075e243febc5e0be46e7b89b3.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1510px;
+    height: 700px;
+
+}
+
+.header__nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.nav__logo {
+    width: 128px;
+    height: 30px;
+    top: 40px;
+    left: 100px;
+    opacity: 1;
+
+}
+.nav__list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.nav__item {
+    width: 44px;
+    height: 20px;
+    top: 45px;
+    left: 532px;
+    opacity: 1;
+    white-space: nowrap;
+}
+.header__title {
+    width: 621px;
+    height: 140px;
+    top: 178px;
+    left: 100px;
+    opacity: 1;
+    margin-top: 50px;
+    font-family: Red Hat Display;
+    font-weight: 500px;
+    font-size: 56px;
+    line-height: 70px;
+    letter-spacing: 0%;
+
+}
+.header__text {
+    width: 516px;
+    height: 96px;
+    top: 348px;
+    left: 100px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 400px;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #555555;
+}
+.header__input{
+    width: 326px;
+    height: 40px;
+    top: 474px;
+    left: 100px;
+    opacity: 1;
+    display: block;
+    margin-top: 50px;
+}
+.header__btn {
+    width: 148px;
+    height: 56px;
+    top: 582px;
+    left: 100px;
+    opacity: 1;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    gap: 10px;
+    background: #402F2C;
+    border: none;
+    color: white;
+    margin-top: 50px    ;
+}
+.social{
+    margin-top: 50px;
+}
+.social__list {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.section__item {
+    width: 89.71190643310547px;
+    height: 28.01308822631836px;
+    top: -0.02px;
+    left: -0.02px;
+    opacity: 1;
+     color: #555555;
+}
+.products__general {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.card__img {
+    width: 600px;
+    height: 484px;
+    top: 1345px;
+    left: 100px;
+    opacity: 1;
+}
+.products{
+    margin-top: 50px;
+}
+.products__cards__title {
+    width: 347px;
+    height: 60px;
+    top: 1849.24px;
+    left: 132px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 60px;
+    letter-spacing: 0%;
+
+}
+.products__card__text {
+    width: 516px;
+    height: 96px;
+    top: 1925.24px;
+    left: 132px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #555555;
+
+}
+.products__buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.poducts__cards__btn {
+    width: 137px;
+    height: 50px;
+    top: 2069px;
+    left: 132px;
+    opacity: 1;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    gap: 10px;
+    color: white;
+    border: none;
+    background: #402F2C;
+}
+.poducts__cards__btn2 {
+    width: 162px;
+    height: 50px;
+    top: 2069px;
+    left: 293px;
+    opacity: 1;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    gap: 10px;
+    border-width: 1px;
+    background-color: white;
+}
+.organic{
+    margin-top: 50px;
+}
+.organic__general {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.organic__card__title {
+    width: 141px;
+    height: 70px;
+    top: 2345px;
+    left: 197px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 700px;
+    font-size: 56px;
+    line-height: 70px;
+    letter-spacing: 0%;
+}
+.organic__card__text {
+    width: 186px;
+    height: 30px;
+    top: 2449px;
+    left: 175px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 400px;
+    font-size: 24pxpx;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #555555;
+}
+.beauty{
+    margin-top: 50px;
+}
+.beauty__general {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.beauty__card__title {
+    width: 520px;
+    height: 140px;
+    top: 2712px;
+    left: 100px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 500px;
+    font-size: 56px;
+    line-height: 70px;
+    letter-spacing: 0%;
+
+}
+.beauty__card__text {
+    width: 608px;
+    height: 128px;
+    top: 2872px;
+    left: 100px;
+    opacity: 1;
+
+}
+.beauty__card__btn {
+    width: 148px;
+    height: 56px;
+    top: 3166px;
+    left: 100px;
+    opacity: 1;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    gap: 10px;
+    background: #402F2C;
+    border: none;
+    color: white;
+}
+.beauty__img {
+    width: 600px;
+    height: 600px;
+    top: 2667px;
+    left: 740px;
+    opacity: 1;
+}
+.amazing{
+    margin-top: 50px;
+}
+.amazing__general {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.amazing__img {
+    width: 583px;
+    height: 554px;
+    top: 3397px;
+    left: 63px;
+    opacity: 1;
+}
+.amazing__card__title {
+    width: 256px;
+    height: 40px;
+    top: 3427px;
+    left: 700px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 500px;
+    font-size: 30px;
+    line-height: 40px;
+    letter-spacing: 0%;
+}
+.amazing__card__text {
+    width: 608px;
+    height: 128px;
+    top: 3546px;
+    left: 700px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 400px;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #555555;
+}
+.amazing__card__title2 {
+    width: 177px;
+    height: 40px;
+    top: 3753px;
+    left: 700px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 500px;
+    font-size: 30px;
+    line-height: 40px;
+    letter-spacing: 0%;
+}
+.news{
+    margin-top: 50px;
+}
+.news__general {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.news__title {
+    width: 558px;
+    height: 46px;
+    top: 4189px;
+    left: 100px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 500px;
+    font-size: 36px;
+    line-height: 46px;
+    letter-spacing: 0%;
+}
+.news__btn {
+    width: 80px;
+    height: 20px;
+    top: 4202px;
+    left: 972px;
+    opacity: 1;
+    background-color: white;
+    border: none;
+}
+.news__btn2 {
+    width: 103px;
+    height: 40px;
+    top: 4192px;
+    left: 1229px;
+    opacity: 1;
+    background: #402F2C;
+    border: none;
+    color: white;
+}
+.footer__general {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.footer__card__title1 {
+    width: 213px;
+    height: 50px;
+    top: 4358px;
+    left: 205px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 700px;
+    font-size: 40px;
+    line-height: 50px;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+}
+.card__text {
+    width: 326px;
+    height: 128px;
+    top: 4446px;
+    left: 205px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 400px;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0%;
+}
+.footer__card__title {
+    width: 96px;
+    height: 24px;
+    top: 4383px;
+    left: 743px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 500px;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+.geneal__card__text {
+    width: 44px;
+    height: 20px;
+    top: 4446px;
+    left: 743px;
+    opacity: 1;
+    font-family: Red Hat Display;
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
